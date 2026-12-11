@@ -1,21 +1,21 @@
 {
   "buildInfo": {
-    "timestamp": "2026-02-05T21:03:07.293Z",
-    "duration": 1770325387293,
-    "nodeVersion": "v22.9.0",
+    "timestamp": "2026-12-11T06:50:42.618Z",
+    "duration": 1796971842618,
+    "nodeVersion": "v22.15.0",
     "platform": "darwin"
   },
   "dataStats": {
     "countries": {
-      "fetched": 242,
-      "processed": 242,
+      "fetched": 243,
+      "processed": 243,
       "withIso3": 0,
       "withBorders": 0
     },
     "borders": {
-      "fetched": 334,
-      "processed": 334,
-      "withGeometry": 334
+      "fetched": 338,
+      "processed": 338,
+      "withGeometry": 338
     },
     "mappings": {
       "iso3Lookup": 0
